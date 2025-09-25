@@ -8,12 +8,36 @@ import { Camera } from "lucide-react"
 
 export function GallerySection() {
   const items = [
-    { title: "Ogden • Full Transformation", tag: "After", src: "/placeholder.svg" },
-    { title: "Salt Lake City • Organization System", tag: "Before", src: "/placeholder.svg" },
-    { title: "Provo • Deep Clean", tag: "After", src: "/placeholder.svg" },
-    { title: "Layton • Space Optimization", tag: "Before", src: "/placeholder.svg" },
-    { title: "Lehi • Custom Shelving", tag: "After", src: "/placeholder.svg" },
-    { title: "Orem • Workbench Setup", tag: "After", src: "/placeholder.svg" },
+    {
+      title: "Ogden • Full Transformation",
+      tag: "After",
+      src: "https://images.pexels.com/photos/4489734/pexels-photo-4489734.jpeg", // clean organized garage
+    },
+    {
+      title: "Salt Lake City • Organization System",
+      tag: "Before",
+      src: "https://images.pexels.com/photos/5691533/pexels-photo-5691533.jpeg", // messy garage before
+    },
+    {
+      title: "Provo • Deep Clean",
+      tag: "After",
+      src: "https://images.pexels.com/photos/3822846/pexels-photo-3822846.jpeg", // spotless floor/clean setup
+    },
+    {
+      title: "Layton • Space Optimization",
+      tag: "Before",
+      src: "https://images.pexels.com/photos/2449452/pexels-photo-2449452.jpeg", // cluttered garage
+    },
+    {
+      title: "Lehi • Custom Shelving",
+      tag: "After",
+      src: "https://images.pexels.com/photos/4792491/pexels-photo-4792491.jpeg", // shelves/tools neatly arranged
+    },
+    {
+      title: "Orem • Workbench Setup",
+      tag: "After",
+      src: "https://images.pexels.com/photos/8960460/pexels-photo-8960460.jpeg", // nice organized workspace
+    },
   ]
 
   return (
