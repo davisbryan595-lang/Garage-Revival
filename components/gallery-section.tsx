@@ -9,34 +9,64 @@ import { Camera } from "lucide-react"
 export function GallerySection() {
   const items = [
     {
-      title: "Ogden • Full Transformation",
+      title: "Pegboard Tool Wall",
       tag: "After",
-      src: "https://images.pexels.com/photos/4489734/pexels-photo-4489734.jpeg", // clean organized garage
+      alt: "Neatly arranged wrenches on a perforated pegboard in a clean workshop wall.",
+      src: "https://images.pexels.com/photos/14637833/pexels-photo-14637833.jpeg?auto=compress&cs=tinysrgb&w=1920&dpr=2",
     },
     {
-      title: "Salt Lake City • Organization System",
+      title: "Workbench – Before",
       tag: "Before",
-      src: "https://images.pexels.com/photos/5691533/pexels-photo-5691533.jpeg", // messy garage before
+      alt: "Cluttered workbench covered in tools and gear in a messy garage.",
+      src: "https://images.pexels.com/photos/115558/pexels-photo-115558.jpeg?auto=compress&cs=tinysrgb&w=1920&dpr=2",
     },
     {
-      title: "Provo • Deep Clean",
+      title: "Clean Garage Bay",
       tag: "After",
-      src: "https://images.pexels.com/photos/3822846/pexels-photo-3822846.jpeg", // spotless floor/clean setup
+      alt: "Mechanic inspecting a car in a tidy, well‑equipped garage bay.",
+      src: "https://images.pexels.com/photos/8985462/pexels-photo-8985462.jpeg?auto=compress&cs=tinysrgb&w=1920&dpr=2",
     },
     {
-      title: "Layton • Space Optimization",
+      title: "Family Garage Project",
+      tag: "After",
+      alt: "Father and son working together on a motorcycle in an organized garage.",
+      src: "https://images.pexels.com/photos/8550649/pexels-photo-8550649.jpeg?auto=compress&cs=tinysrgb&w=1920&dpr=2",
+    },
+    {
+      title: "Vintage Tools – Before",
       tag: "Before",
-      src: "https://images.pexels.com/photos/2449452/pexels-photo-2449452.jpeg", // cluttered garage
+      alt: "Assorted vintage tools hanging on a rustic workshop wall.",
+      src: "https://images.pexels.com/photos/16243261/pexels-photo-16243261.jpeg?auto=compress&cs=tinysrgb&w=1920&dpr=2",
     },
     {
-      title: "Lehi • Custom Shelving",
+      title: "Bike Storage Display",
       tag: "After",
-      src: "https://images.pexels.com/photos/4792491/pexels-photo-4792491.jpeg", // shelves/tools neatly arranged
+      alt: "Classic bicycle showcased indoors against a clean backdrop.",
+      src: "https://images.pexels.com/photos/1835898/pexels-photo-1835898.jpeg?auto=compress&cs=tinysrgb&w=1920&dpr=2",
     },
     {
-      title: "Orem • Workbench Setup",
+      title: "Polished Floor Setup",
       tag: "After",
-      src: "https://images.pexels.com/photos/8960460/pexels-photo-8960460.jpeg", // nice organized workspace
+      alt: "Minimalist room with a modern motorbike on a polished floor.",
+      src: "https://images.pexels.com/photos/20313909/pexels-photo-20313909.jpeg?auto=compress&cs=tinysrgb&w=1920&dpr=2",
+    },
+    {
+      title: "Tool Chest & Power Tools",
+      tag: "After",
+      alt: "Electric screwdriver and hand tools organized near a tool chest.",
+      src: "https://images.pexels.com/photos/4792494/pexels-photo-4792494.jpeg?auto=compress&cs=tinysrgb&w=1920&dpr=2",
+    },
+    {
+      title: "Wrenches Lined Up",
+      tag: "After",
+      alt: "Wrenches and hand tools neatly arranged on a workshop wall.",
+      src: "https://images.pexels.com/photos/162553/keys-workshop-mechanic-tools-162553.jpeg?auto=compress&cs=tinysrgb&w=1920&dpr=2",
+    },
+    {
+      title: "Organized Tools Wall",
+      tag: "After",
+      alt: "Hammers, scissors, and tools hanging in order on a workshop wall.",
+      src: "https://images.pexels.com/photos/7484795/pexels-photo-7484795.jpeg?auto=compress&cs=tinysrgb&w=1920&dpr=2",
     },
   ]
 
@@ -50,7 +80,7 @@ export function GallerySection() {
             <span className="text-primary">gallery</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto text-pretty">
-            Real projects from Utah families. See the difference a professional garage transformation makes.
+            Real projects curated to inspire your garage upgrade. Explore organized tool walls, polished floors, and smart storage.
           </p>
         </div>
 
@@ -61,11 +91,11 @@ export function GallerySection() {
                 <AspectRatio ratio={16 / 9}>
                   <Image
                     src={item.src}
-                    alt={item.title}
+                    alt={item.alt}
                     fill
                     className="object-cover"
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                    priority={idx < 2}
+                    priority={idx < 3}
                   />
                 </AspectRatio>
                 <div className="absolute left-4 top-4 inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-primary/10 text-primary border border-primary/20">
